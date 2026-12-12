@@ -1,6 +1,56 @@
 {
   "days": [
     {
+      "date": "2026-12-13",
+      "picks": [
+        {
+          "slot": "固定清單",
+          "tag": "製作人視角",
+          "source": "PAR 表演藝術",
+          "published": "2026-12-13",
+          "title": "拋開勝負 打破界線的狂歡：法蘭克福「燃燒吧舞池——舞蹈對決」",
+          "summary": "「燃燒吧舞池」從德勒斯登移師法蘭克福，以抽籤組成混合隊伍，讓古典芭蕾、當代舞與街舞者在未知音樂下即興合作。文章指出此賽制已以「Battle of Styles」之名授權巡演，並將在衛武營演出，但宣傳未標示德勒斯登的原始創作脈絡，是製作人與場館值得思考的課題。可作為引進國際製作時署名與版權處理的參考。",
+          "url": "https://par.npac-ntch.org/tw/article/doc/HOM16A2A5U"
+        },
+        {
+          "slot": "固定清單",
+          "tag": "創作與設計",
+          "source": "Shopping Design",
+          "published": "2026-12-11",
+          "title": "2026 SDA BEST100 獎盃設計幕後！設計師陳普從一顆豌豆出發手繪 100 種樣貌，4 大設計亮點公開",
+          "summary": "設計師陳普以筆記本作為獎盃，親手繪製 100 組互不相同的封面，並邀請獲獎者在上面接力創作。文章整理出樣貌獨特、可持續書寫的互動性、取材自文具店的日常媒材，以及規格中的吉祥寓意四個亮點。可參考如何把獎項實體物件設計成參與式體驗。",
+          "url": "https://www.shoppingdesign.com.tw/post/view/14027"
+        },
+        {
+          "slot": "固定清單",
+          "tag": "使用者體驗",
+          "source": "數位時代",
+          "published": "2026-12-03",
+          "title": "Spotify 2026年度回顧上線！新增「音樂雙胞胎」跨國配對，3步驟看自己的Wrapped",
+          "summary": "Spotify 於 12 月 2 日推出 2026 年度回顧，新增「音樂雙胞胎」功能，匿名配對其他國家品味相近的聽眾並推薦一首歌。功能限 18 歲以上、需聽過至少 30 首歌與 5 位歌手，且個人回顧僅能在手機 App 內查看。可觀察數據個人化如何轉為社群分享的體驗設計。",
+          "url": "https://www.bnext.com.tw/article/93323/spotify-2026-wrapped-audio-twin"
+        },
+        {
+          "slot": "不限來源",
+          "tag": "空間體驗設計",
+          "source": "500輯",
+          "published": "2026-12-11",
+          "title": "Gentle Monster 推出智慧眼鏡系列，從首爾到洛杉磯打造沉浸式體驗空間",
+          "summary": "Gentle Monster 於 12 月 10 日在美國與韓國推出智慧眼鏡系列，與三星電子合作並整合 Google Gemini AI，共 16 款設計。首爾的 HAUS NOWHERE SEOUL 等體驗據點與洛杉磯 Melrose Avenue 的快閃店，是這次發表的體驗空間。可看科技產品如何靠品牌空間建立體驗。",
+          "url": "https://500times.udn.com/wtimes/story/120842/9934344"
+        },
+        {
+          "slot": "不限來源",
+          "tag": "AI 趨勢",
+          "source": "科技新報",
+          "published": "2026-12-11",
+          "title": "AI 省下的時間沒換來休息，丹麥 2.5 萬人調查：近 85% 拿去做別的工作",
+          "summary": "芝加哥大學與哥本哈根大學研究丹麥約 2.5 萬名勞工，發現因 AI 聊天機器人省下時間的人中，84.7% 把時間投入其他工作，僅 7.2% 用於休息。使用 ChatGPT 兩年後，AI 對實際收入與帳面工時幾乎沒有影響，唯一明顯差異是使用者更常轉換職業。可反思團隊導入 AI 工具後的工時與工作分配。",
+          "url": "https://technews.tw/2026/12/11/denmark-ai-study-time-savings-work-income-hours/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "picks": [
         {
