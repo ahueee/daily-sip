@@ -128,7 +128,8 @@ h1{font-family:var(--serif);font-weight:400;font-size:18px;line-height:1.4;margi
     }).join('');
 
     const showPast = read => {
-      const past = days.slice(1).map(d => ({ ...d, picks: d.picks.filter(p => read.has(p.url)) })).filter(d => d.picks.length);
+      const seen = new Set();
+      const past = days.slice(1).map(d => ({ ...d, picks: d.picks.filter(p => read.has(p.url) && !seen.has(p.url) && seen.add(p.url)) })).filter(d => d.picks.length);
       document.getElementById('pastList').innerHTML = !past.length ? '<p class="empty">還沒有讀過的文章。</p>' : past.map(d => `
         <div class="day"><h4>${esc(fmt(d.date))}</h4><div class="grid">
           ${d.picks.map(p => `<a class="item" data-u="${esc(p.url)}" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener"><small>${esc(p.source)}・${esc(p.tag)}</small><b>${esc(p.title)}</b><span>讀原文 →</span></a>`).join('')}

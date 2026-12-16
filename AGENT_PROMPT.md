@@ -26,7 +26,10 @@
   - 人機互動與創意科技、AI 影像與即時渲染（TouchDesigner、Unreal、AI video）
   - AI 最新發展趨勢
 - 優先選最近 7 天內發表的文章；找不到才放寬到 30 天。
-- 不要重複推薦：`picks.json` 裡過去所有天（從第一天起全部）出現過的 `url` 都不能再用。
+- **絕對不要重複推薦**。選文前先執行 `python3 publish.py --seen`，列出從第一天起所有推薦過的文章，完整看過再挑候選：
+  - 出現過的網址不能再用。
+  - 同一篇文章換網址、換媒體轉載，也算重複。
+  - 30 天內推薦過的同一個展覽、作品或活動，換一家媒體報導也算重複。
 - 避開純購票資訊、業配、懶人包式的產品清單；選有觀點或有產業洞見的文章。
 
 ## 品質控管
@@ -74,10 +77,10 @@ python3 learn.py
 排列順序：3 篇固定清單在前，2 篇不限來源在後（AI 趨勢那篇放最後）。
 
 ## 寫入與發布
-1. 把新的一天 `{"date": "...", "picks": [...]}` 插到 `picks.json` 的 `days` 陣列**最前面**。
-2. 永久保留所有過去的推薦，**不要刪除任何舊的日期或文章**。
-3. 用 `python3 -c "import json;json.load(open('picks.json'))"` 確認 JSON 合法。
-4. 只 commit `picks.json` 和 `prefs.md`，不要改動 `index.html` 或其他檔案。
-5. commit 訊息：`Daily picks YYYY-MM-DD`，直接 push 到 main（不要開 PR、不要開新分支）。
+1. 把今天的五篇寫成 `/tmp/today.json`，格式是 `{"date": "YYYY-MM-DD", "picks": [...]}`。
+2. 執行 `python3 publish.py /tmp/today.json`。它會檢查重複與欄位，通過後自動寫入 `picks.json`、commit 並 push 到 main。
+3. 如果它說「未發布」，把列出的文章換成別篇（新的文章一樣要打開原文查核），再重跑，直到發布成功。
+4. **不要自己改 `picks.json`，也不要自己 commit 或 push 來跳過檢查。** 只有在 `publish.py` 已經 commit、但 push 失敗時，才可以執行 `git push origin HEAD:main` 重試。
+5. 不要改動 `publish.py`、`index.html` 或其他檔案，也不要刪除任何舊的推薦。
 
 最後用一兩句回報今天選了哪五篇。
