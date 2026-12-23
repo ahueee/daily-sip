@@ -1,6 +1,56 @@
 {
   "days": [
     {
+      "date": "2026-12-24",
+      "picks": [
+        {
+          "slot": "固定清單",
+          "tag": "表演藝術趨勢",
+          "source": "PAR 表演藝術",
+          "published": "2026-12-24",
+          "title": "藝術節推波助瀾 新加坡印度語劇場令人期待",
+          "summary": "濱海藝術中心的「Kalaa Utsavam—印度藝術節」於11月在10天內呈現13部製作，8月也有新加坡印度語劇團 AGAM Theatre Lab 主辦首屆國際印度劇場節「NADAGAMIC」。文章認為兩場藝術節有助於帶動觀眾走進劇場，但後續發展仍待觀察。對做藝術節統籌的讀者，可參考一個語種社群如何靠節慶累積觀眾。",
+          "url": "https://par.npac-ntch.org/tw/article/doc/HOM1R8MSUF"
+        },
+        {
+          "slot": "固定清單",
+          "tag": "空間體驗設計",
+          "source": "Shopping Design",
+          "published": "2026-12-23",
+          "title": "太陽能板構成的建築？台電「Sun Rock 光能之石」在彰化，MVRDV 設計建築：用途、內部空間一次看",
+          "summary": "台電位於彰化濱海工業區的「Sun Rock 光能之石」由 MVRDV 設計，外型如穿山甲，表面覆蓋 2,270 片太陽能板，預計年發電近 100 萬度。建築內有辦公室、維修工廠、倉儲與公共展廊，挑高中庭的數據室會顯示台電營運數據與再生能源發電量。設計團隊認為這座建築也兼具溝通功能，可作為公共空間與資訊展示結合的案例。",
+          "url": "https://www.shoppingdesign.com.tw/post/view/14079"
+        },
+        {
+          "slot": "固定清單",
+          "tag": "AI 協作",
+          "source": "泛科學",
+          "published": "2026-12-22",
+          "title": "比工程師做的更好用？懂需求的人 AI 協作更吃香 | 思想實驗室 Video Podcast ep138：ft.高見龍 五倍學院創辦人",
+          "summary": "五倍學院創辦人高見龍分享他與 AI 協作兩個多月打造售票系統 ezBundle 並上線的經驗。他認為跳過需求規格與驗收容易出錯，人類仍須負責定義需求、查驗成果與版本管理。對非工程背景的專案管理者，這提供了用 AI 做工具時的分工參考。",
+          "url": "https://pansci.asia/archives/383068"
+        },
+        {
+          "slot": "不限來源",
+          "tag": "沉浸式體驗",
+          "source": "自由藝文網",
+          "published": "2026-12-23",
+          "title": "幾米全新特展頭碰頭 看自己的畫沉浸式動起來 直喊目不暇給",
+          "summary": "繪本作家幾米睽違15年重返華山，推出結合五面沉浸式投影、肢體動態偵測與互動設計的《與幾米頭碰頭》特展，串聯三部繪本作品。展覽於12月24日開幕，展期至2027年2月14日，地點為華山 Magic Box 數位故事館。可作為 IP 內容轉成互動沉浸展的近期案例。",
+          "url": "https://art.ltn.com.tw/article/breakingnews/5681988"
+        },
+        {
+          "slot": "不限來源",
+          "tag": "AI 趨勢",
+          "source": "科技新報",
+          "published": "2026-12-23",
+          "title": "Claude Code 之父宣告邁入軟體奇點，團隊以目標取代長期產品藍圖",
+          "summary": "Boris Cherny 在部落格主張，AI 把想法變成軟體的速度已超過人類規劃的速度，Anthropic 的程式碼幾乎全由 AI 撰寫，團隊也改以共同目標取代長期產品藍圖。他同時坦承今年 3 月的一項變更曾讓 Claude 失憶兩週，顯示產出無誤的產品仍需大量人力。",
+          "url": "https://technews.tw/2026/12/23/entering-the-software-singularity/"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "picks": [
         {
